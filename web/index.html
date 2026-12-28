@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Щоденник самоспостереження</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <strong data-text="title">Щоденник самоспостереження</strong>
+      <div class="controls">
+        <label><span data-text="language">Мова</span>
+          <select id="language"><option value="uk">Українська</option><option value="en">English</option></select>
+        </label>
+        <label><span data-text="unit">Одиниці температури</span>
+          <select id="unit"><option>C</option><option>F</option></select>
+        </label>
+        <button id="logout" type="button" data-text="logout" hidden></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <p id="notice" role="status"></p>
+    <section id="auth">
+      <h1 data-text="login">Вхід</h1>
+      <form id="login">
+        <label><span data-text="email">Електронна пошта</span><input name="email" type="email" autocomplete="username" required></label>
+        <label><span data-text="password">Пароль</span><input name="password" type="password" autocomplete="current-password" required></label>
+        <button data-text="login">Вхід</button>
+      </form>
+    </section>
+    <div id="workspace" hidden>
+      <nav aria-label="Menu">
+        <button data-view="profile" data-text="profile"></button>
+        <button data-view="history" data-text="history"></button>
+        <button data-view="stats" data-text="stats"></button>
+        <button data-view="alerts" data-text="alerts"></button>
+        <button id="rules-tab" data-view="rules" data-text="rules" hidden></button>
+      </nav>
+      <section id="content"></section>
+    </div>
+  </main>
+</body>
+</html>

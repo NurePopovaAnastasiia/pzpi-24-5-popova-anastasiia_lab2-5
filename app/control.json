@@ -1,0 +1,22 @@
+[
+{"metric": "pulse", "case": "усередині", "history": [70, 72, 74], "value": 70, "flag": "ok", "expected": "within"},
+{"metric": "pulse", "case": "верхня межа", "history": [70, 72, 74], "value": 79, "flag": "ok", "expected": "within"},
+{"metric": "pulse", "case": "нижня межа", "history": [70, 72, 74], "value": 65, "flag": "ok", "expected": "within"},
+{"metric": "pulse", "case": "вище", "history": [70, 72, 74], "value": 80, "flag": "ok", "expected": "alert"},
+{"metric": "pulse", "case": "нижче", "history": [70, 72, 74], "value": 64, "flag": "ok", "expected": "alert"},
+{"metric": "pulse", "case": "поза шкалою", "history": [70, 72, 74], "value": 0, "flag": "ok", "expected": "unreliable"},
+{"metric": "pulse", "case": "брак історії", "history": [70, 72], "value": 80, "flag": "ok", "expected": "insufficient"},
+{"metric": "pulse", "case": "немає контакту", "history": [70, 72, 74], "value": 80, "flag": "contact_error", "expected": "unreliable"},
+{"metric": "pulse", "case": "втрата сигналу", "history": [70, 72, 74], "value": 80, "flag": "signal_error", "expected": "unreliable"},
+{"metric": "pulse", "case": "пропуск", "history": [70, 72, 74], "value": null, "flag": "ok", "expected": "unreliable"},
+{"metric": "surface_temp", "case": "усередині", "history": [32, 32.5, 33], "value": 32.5, "flag": "ok", "expected": "within"},
+{"metric": "surface_temp", "case": "верхня межа", "history": [32, 32.5, 33], "value": 33.5, "flag": "ok", "expected": "within"},
+{"metric": "surface_temp", "case": "нижня межа", "history": [32, 32.5, 33], "value": 31.5, "flag": "ok", "expected": "within"},
+{"metric": "surface_temp", "case": "вище", "history": [32, 32.5, 33], "value": 34, "flag": "ok", "expected": "alert"},
+{"metric": "surface_temp", "case": "нижче", "history": [32, 32.5, 33], "value": 31, "flag": "ok", "expected": "alert"},
+{"metric": "surface_temp", "case": "поза шкалою", "history": [32, 32.5, 33], "value": 70, "flag": "ok", "expected": "unreliable"},
+{"metric": "surface_temp", "case": "брак історії", "history": [32, 32.5], "value": 34, "flag": "ok", "expected": "insufficient"},
+{"metric": "surface_temp", "case": "немає контакту", "history": [32, 32.5, 33], "value": 34, "flag": "contact_error", "expected": "unreliable"},
+{"metric": "surface_temp", "case": "втрата сигналу", "history": [32, 32.5, 33], "value": 34, "flag": "signal_error", "expected": "unreliable"},
+{"metric": "surface_temp", "case": "пропуск", "history": [32, 32.5, 33], "value": null, "flag": "ok", "expected": "unreliable"}
+]
